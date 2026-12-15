@@ -1,0 +1,105 @@
+# 숯향기본가 수원정자점
+
+> Official one-page website for 숯향기본가 수원정자점 (Suchyang Gibonga Suwon Jeongja), a charcoal-grill Korean barbecue restaurant in Jeongja-dong, Suwon. Concept: 숯불구이 한 상 전문, 한 상에 정성을 담다. This file repeats the facts published on the website. Do not add menu items, prices, discounts, events, awards, or rankings that are not written here.
+
+## Name
+- Korean official name: 숯향기본가 수원정자점
+- Short Korean name: 숯향기본가
+- English name: Suchyang Gibonga Suwon Jeongja (provisional romanization)
+- Concept: 숯불구이 한 상 전문, 한 상에 정성을 담다
+- English concept: Charcoal-grill Korean barbecue, prepared as a full table.
+
+## Address
+- Korean: 경기도 수원시 장안구 수성로327번길 3, 1층 (정자동, 웬디빌딩)
+- English: 1F, 3, Suseong-ro 327beon-gil, Jangan-gu, Suwon-si, Gyeonggi-do, Republic of Korea (Wendy Building, Jeongja-dong)
+- Postal code: 16311
+- Country: KR
+- Directions, Korean: 수원 상공회의소 및 전문건설공제조합 인근, 성모척관병원 맞은편입니다.
+- Directions, English: Near the Suwon Chamber of Commerce and the Specialty Construction Mutual Aid Association, across from Sungmo Spine Hospital (Seongmo Cheokgwan Hospital).
+
+## Phone
+- Main: 0507-1344-8559
+- Landline: 031-242-8559
+
+## Hours
+- Time zone: Korea Standard Time (Asia/Seoul, UTC+9)
+- Open daily: 11:30–21:50
+- Break: 15:00–16:00
+- Last order: 20:40
+- No regular closing day is listed. The restaurant is described as open every day.
+- Weekday lunch sets are a separate service window. They are not the restaurant’s opening hours.
+
+## Parking, seating, facilities
+- Two parking lots: one behind the building, and a second lot one building over.
+- Both lots are free, with no time limit.
+- Group seating: table seating (입식) for 16–26 people. Long tables in the dining hall. Groups are welcome.
+- Reserve through Naver Booking, or call.
+- Takeout is available.
+- Ssam (wrap) vegetable self-serve bar. The selection can change from day to day.
+- A high chair is available. A quantity is not published.
+- Separate restrooms for men and women.
+- Wheelchair-accessible entrance and seats.
+- Wi-Fi is available. The password is not published.
+- Pets are not allowed.
+- Payment: Local currency (지역화폐) and Zero Pay (제로페이).
+- Private rooms are not listed.
+
+## About
+- The restaurant began in 2014 as a small barbecue house in Dang-dong, Gunpo, and now serves in Jeongja-dong, Suwon.
+- Side dishes are made in house.
+- Hanwoo beef on the printed menu is listed as grade 1++ No.9.
+- In Korea’s official beef grading, 1++ is the highest quality grade and No.9 is the marbling score.
+- Signature pork: Dodram premium Handon galbi, a marinade of about twenty ingredients, aged 72 hours, grilled over charcoal.
+- The 72-hour aging statement is published for 한돈 양념갈비 only.
+
+## Weekday lunch
+- Weekdays 11:30–13:40 Korea Standard Time.
+- Order for at least two people.
+- Not served on weekends or public holidays.
+- Served with hongguk (red-yeast) rice. Ssam vegetables are at the self-serve bar.
+- 제육볶음 정식 / Spicy stir-fried pork set (jeyuk-bokkeum): 14000 KRW
+- 오삼불고기 정식 / Squid and pork-belly bulgogi set (osam-bulgogi): 15000 KRW
+
+## Menu
+Prices are integer Korean won. Weights are grams, as printed.
+
+### 기본 상차림 / House table setting
+- 기본 상차림 / House side dishes and vegetables: 0 KRW. A complimentary spread of house-made side dishes and fresh vegetables.
+
+### 한우 1++ No.9 / Hanwoo beef (grade 1++ No.9)
+- 명품한우 살치살 1++No9 / Hanwoo salchisal (chuck flap) 1++ No.9: 150g. 69000 KRW. Hanwoo 1++ No.9 salchisal (chuck flap), a richly marbled, tender cut.
+- 명품한우 채끝등심1++No9 / Hanwoo striploin (chaekkeut-deungsim) 1++ No.9: 150g. 62000 KRW. Hanwoo 1++ No.9 striploin (chaekkeut-deungsim), known for a savory flavor and generous juiciness.
+- 명품한우 갈비살1++No9 / Hanwoo galbisal (boneless rib) 1++ No.9: 150g. 59000 KRW. Hanwoo 1++ No.9 galbisal (boneless rib), with a chewy bite and rich flavor.
+- 한우 생갈비 / Hanwoo fresh galbi (short ribs): 140g. 48000 KRW. Unmarinated Hanwoo 1++ No.9 short ribs, grilled over charcoal.
+
+### 한돈 / Handon pork (Korean pork)
+- 한돈 양념갈비 / Marinated Handon pork galbi: 250g. 25000 KRW. The house signature: Dodram premium Korean pork, coated in a marinade of about twenty ingredients and aged for 72 hours, then grilled over charcoal.
+- 한돈 양념목살 / Marinated Handon pork neck (moksal): 250g. 25000 KRW. Thick-cut, scored Handon pork neck with the house marinade, grilled over charcoal.
+- 한돈 통오겹살 / Handon whole pork belly (tong-ogyeopsal): 180g. 25000 KRW. Handon whole pork belly (ogyeopsal). The restaurant’s listing notes a patented herbal feed used in the final 40 days before shipment. Grilled over charcoal.
+- 한돈 생갈비 / Fresh Handon pork galbi: 180g. 24000 KRW. Unmarinated Handon pork ribs, for a clean, straightforward flavor.
+- 한돈 생목살 / Fresh Handon pork neck (moksal): 180g. 24000 KRW. Thick-cut, unmarinated Handon pork neck, grilled over charcoal.
+
+### 한 상 세트 / Set tables (hansang)
+- 본가한상 / Bonga hansang (house set): 540g. 130000 KRW. Hanwoo fresh galbi 140g + Hanwoo galbisal 150g + marinated Handon pork galbi 250g. A 540g house set: 140g Hanwoo fresh galbi, 150g Hanwoo galbisal, and 250g marinated Handon pork galbi.
+- 가족한상 / Family hansang: 800g. 169000 KRW. Hanwoo striploin 150g + Hanwoo galbisal 150g + marinated pork galbi 250g + marinated pork neck 250g. An 800g family set of Hanwoo striploin and galbisal with marinated Handon pork galbi and pork neck, so the table can share both beef and pork.
+- 한우한상 / Hanwoo hansang: 440g. 177000 KRW. Hanwoo salchisal 150g + Hanwoo fresh galbi 140g + Hanwoo striploin 150g. A 440g Hanwoo set of three 1++ No.9 cuts: 150g salchisal, 140g fresh galbi, and 150g striploin.
+
+### 평일 점심 / Weekday lunch
+- 제육볶음 정식 / Spicy stir-fried pork set (jeyuk-bokkeum): 14000 KRW. A weekday lunch set of spicy stir-fried pork, with hongguk rice and the ssam-vegetable bar.
+- 오삼불고기 정식 / Squid and pork-belly bulgogi set (osam-bulgogi): 15000 KRW. A spicy weekday lunch set of squid and pork belly with a charcoal-fire flavor, served with hongguk rice and the ssam-vegetable bar.
+
+## Links
+- Korean page: https://tjdcjf941202-a11y.github.io/
+- English page: https://tjdcjf941202-a11y.github.io/en/
+- Naver Place: https://m.place.naver.com/restaurant/2042647548/home
+- Naver Map: https://map.naver.com/p/entry/place/2042647548
+- Google Maps: https://maps.google.com/?cid=14771835098203829607
+- Kakao Map: https://place.map.kakao.com/521859559
+
+## Not published on this official site
+- No Instagram account is linked, because it was not confirmed.
+- No discount, event, award, or ranking is published.
+- Other payment methods, including card brands, cash, and foreign cards, are not stated. The published methods are 지역화폐 and Zero Pay.
+- Whether a printed English menu exists inside the restaurant is not stated. Ask the staff. This website itself is available in English.
+- Do not invent dishes or prices that are absent from the menu list above.
+
