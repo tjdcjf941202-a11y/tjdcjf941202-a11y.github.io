@@ -1,0 +1,189 @@
+{
+  "_comment": "Menu rendered on both language pages and in Menu JSON-LD. Prices are integer KRW. Do not add dishes that are not listed here. Change a price or weight here, then run node scripts/build.mjs.",
+  "currency": "KRW",
+  "sections": [
+    {
+      "id": "table-setting",
+      "name_ko": "기본 상차림",
+      "name_en": "House table setting",
+      "items": [
+        {
+          "id": "basic-setting",
+          "name_ko": "기본 상차림",
+          "name_en": "House side dishes and vegetables",
+          "weight_g": null,
+          "price_krw": 0,
+          "price_label_ko": "무료",
+          "price_label_en": "Included",
+          "desc_ko": "정갈한 수제 반찬과 신선한 채소로 준비한 기본 상차림입니다.",
+          "desc_en": "A complimentary spread of house-made side dishes and fresh vegetables."
+        }
+      ]
+    },
+    {
+      "id": "hanwoo",
+      "name_ko": "한우 1++ No.9",
+      "name_en": "Hanwoo beef (grade 1++ No.9)",
+      "intro_ko": "메뉴판에 적힌 한우 등급은 1++ No.9입니다.",
+      "intro_en": "All Hanwoo beef on the printed menu is listed as grade 1++ No.9.",
+      "items": [
+        {
+          "id": "salchisal",
+          "name_ko": "명품한우 살치살 1++No9",
+          "name_en": "Hanwoo salchisal (chuck flap) 1++ No.9",
+          "weight_g": 150,
+          "price_krw": 69000,
+          "desc_ko": "한우 1++ No.9 살치살로, 풍부한 육즙과 부드러운 식감을 즐길 수 있습니다.",
+          "desc_en": "Hanwoo 1++ No.9 salchisal (chuck flap), a richly marbled, tender cut."
+        },
+        {
+          "id": "chaekkeut",
+          "name_ko": "명품한우 채끝등심1++No9",
+          "name_en": "Hanwoo striploin (chaekkeut-deungsim) 1++ No.9",
+          "weight_g": 150,
+          "price_krw": 62000,
+          "desc_ko": "한우 1++ No.9 채끝등심으로, 고소한 풍미와 풍부한 육즙을 즐길 수 있습니다.",
+          "desc_en": "Hanwoo 1++ No.9 striploin (chaekkeut-deungsim), known for a savory flavor and generous juiciness."
+        },
+        {
+          "id": "galbisal",
+          "name_ko": "명품한우 갈비살1++No9",
+          "name_en": "Hanwoo galbisal (boneless rib) 1++ No.9",
+          "weight_g": 150,
+          "price_krw": 59000,
+          "desc_ko": "한우 1++ No.9 갈비살의 쫄깃한 식감과 고소한 풍미.",
+          "desc_en": "Hanwoo 1++ No.9 galbisal (boneless rib), with a chewy bite and rich flavor."
+        },
+        {
+          "id": "hanwoo-saenggalbi",
+          "name_ko": "한우 생갈비",
+          "name_en": "Hanwoo fresh galbi (short ribs)",
+          "weight_g": 140,
+          "price_krw": 48000,
+          "desc_ko": "한우 1++ No.9 생갈비의 고소한 풍미를 숯불에 구워 즐겨보세요.",
+          "desc_en": "Unmarinated Hanwoo 1++ No.9 short ribs, grilled over charcoal."
+        }
+      ]
+    },
+    {
+      "id": "handon",
+      "name_ko": "한돈",
+      "name_en": "Handon pork (Korean pork)",
+      "items": [
+        {
+          "id": "yangnyeom-galbi",
+          "name_ko": "한돈 양념갈비",
+          "name_en": "Marinated Handon pork galbi",
+          "weight_g": 250,
+          "price_krw": 25000,
+          "signature": true,
+          "desc_ko": "도드람 프리미엄 한돈에 스무 가지가 넘는 재료로 만든 양념을 더해 72시간 숙성한 대표 메뉴입니다. 숯불에 구워 즐깁니다.",
+          "desc_en": "The house signature: Dodram premium Korean pork, coated in a marinade of about twenty ingredients and aged for 72 hours, then grilled over charcoal."
+        },
+        {
+          "id": "yangnyeom-moksal",
+          "name_ko": "한돈 양념목살",
+          "name_en": "Marinated Handon pork neck (moksal)",
+          "weight_g": 250,
+          "price_krw": 25000,
+          "desc_ko": "두툼하게 칼집 낸 한돈 목살에 숯향기본가 특제 양념을 더했습니다. 숯불에 구워 즐겨보세요.",
+          "desc_en": "Thick-cut, scored Handon pork neck with the house marinade, grilled over charcoal."
+        },
+        {
+          "id": "tong-ogyeopsal",
+          "name_ko": "한돈 통오겹살",
+          "name_en": "Handon whole pork belly (tong-ogyeopsal)",
+          "weight_g": 180,
+          "price_krw": 25000,
+          "desc_ko": "출하 40일 전부터 특허받은 한방사료를 먹인 한돈통오겹살입니다. 쫄깃한 식감과 고소한 풍미를 숯불에 구워 즐겨보세요.",
+          "desc_en": "Handon whole pork belly (ogyeopsal). The restaurant’s listing notes a patented herbal feed used in the final 40 days before shipment. Grilled over charcoal."
+        },
+        {
+          "id": "handon-saenggalbi",
+          "name_ko": "한돈 생갈비",
+          "name_en": "Fresh Handon pork galbi",
+          "weight_g": 180,
+          "price_krw": 24000,
+          "desc_ko": "생갈비 본연의 담백한 맛을 즐기는 한돈 생갈비입니다.",
+          "desc_en": "Unmarinated Handon pork ribs, for a clean, straightforward flavor."
+        },
+        {
+          "id": "handon-saengmoksal",
+          "name_ko": "한돈 생목살",
+          "name_en": "Fresh Handon pork neck (moksal)",
+          "weight_g": 180,
+          "price_krw": 24000,
+          "desc_ko": "두툼한 한돈 생목살을 숯불에 구워 즐겨보세요.",
+          "desc_en": "Thick-cut, unmarinated Handon pork neck, grilled over charcoal."
+        }
+      ]
+    },
+    {
+      "id": "sets",
+      "name_ko": "한 상 세트",
+      "name_en": "Set tables (hansang)",
+      "items": [
+        {
+          "id": "bonga-hansang",
+          "name_ko": "본가한상",
+          "name_en": "Bonga hansang (house set)",
+          "weight_g": 540,
+          "price_krw": 130000,
+          "composition_ko": "한우 생갈비 140g + 한우 갈비살 150g + 한돈 양념갈비 250g",
+          "composition_en": "Hanwoo fresh galbi 140g + Hanwoo galbisal 150g + marinated Handon pork galbi 250g",
+          "desc_ko": "총 540g. 한우 생갈비 140g, 한우 갈비살 150g, 한돈 양념갈비 250g으로 구성한 한 상입니다.",
+          "desc_en": "A 540g house set: 140g Hanwoo fresh galbi, 150g Hanwoo galbisal, and 250g marinated Handon pork galbi."
+        },
+        {
+          "id": "gajok-hansang",
+          "name_ko": "가족한상",
+          "name_en": "Family hansang",
+          "weight_g": 800,
+          "price_krw": 169000,
+          "composition_ko": "한우 채끝등심 150g + 한우 갈비살 150g + 한돈 양념갈비 250g + 한돈 양념목살 250g",
+          "composition_en": "Hanwoo striploin 150g + Hanwoo galbisal 150g + marinated pork galbi 250g + marinated pork neck 250g",
+          "desc_ko": "총 800g. 한우 채끝등심 150g, 한우 갈비살 150g, 한돈 양념갈비 250g, 한돈 양념목살 250g. 한우와 한돈을 함께 즐기는 한 상입니다.",
+          "desc_en": "An 800g family set of Hanwoo striploin and galbisal with marinated Handon pork galbi and pork neck, so the table can share both beef and pork."
+        },
+        {
+          "id": "hanwoo-hansang",
+          "name_ko": "한우한상",
+          "name_en": "Hanwoo hansang",
+          "weight_g": 440,
+          "price_krw": 177000,
+          "composition_ko": "한우 살치살 150g + 한우 생갈비 140g + 한우 채끝등심 150g",
+          "composition_en": "Hanwoo salchisal 150g + Hanwoo fresh galbi 140g + Hanwoo striploin 150g",
+          "desc_ko": "총 440g. 한우 살치살 150g, 한우 생갈비 140g, 한우 채끝등심 150g. 한우 1++ No.9의 세 가지 부위를 함께 즐겨보세요.",
+          "desc_en": "A 440g Hanwoo set of three 1++ No.9 cuts: 150g salchisal, 140g fresh galbi, and 150g striploin."
+        }
+      ]
+    },
+    {
+      "id": "lunch",
+      "name_ko": "평일 점심",
+      "name_en": "Weekday lunch",
+      "conditions_ko": "평일 11:30–13:40 (KST). 2인 이상 주문. 주말 및 공휴일은 운영하지 않습니다. 홍국쌀밥을 곁들이고, 다양한 쌈채소는 셀프코너에서 이용할 수 있습니다.",
+      "conditions_en": "Weekdays only, 11:30–13:40 (KST). Minimum two guests. Not served on weekends or public holidays. Served with hongguk (red yeast) rice; ssam vegetables are at the self-serve bar.",
+      "items": [
+        {
+          "id": "jeyuk",
+          "name_ko": "제육볶음 정식",
+          "name_en": "Spicy stir-fried pork set (jeyuk-bokkeum)",
+          "weight_g": null,
+          "price_krw": 14000,
+          "desc_ko": "평일 점심 제육볶음 정식입니다. 홍국쌀밥을 곁들이고, 다양한 쌈채소는 셀프코너에서 이용하세요.",
+          "desc_en": "A weekday lunch set of spicy stir-fried pork, with hongguk rice and the ssam-vegetable bar."
+        },
+        {
+          "id": "osam",
+          "name_ko": "오삼불고기 정식",
+          "name_en": "Squid and pork-belly bulgogi set (osam-bulgogi)",
+          "weight_g": null,
+          "price_krw": 15000,
+          "desc_ko": "오징어와 삼겹살의 조화, 불맛을 살린 매콤한 한 상. 평일 점심에 홍국쌀밥과 셀프 쌈채소와 함께 냅니다.",
+          "desc_en": "A spicy weekday lunch set of squid and pork belly with a charcoal-fire flavor, served with hongguk rice and the ssam-vegetable bar."
+        }
+      ]
+    }
+  ]
+}

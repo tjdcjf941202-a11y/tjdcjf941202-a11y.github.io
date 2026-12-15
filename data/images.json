@@ -1,0 +1,89 @@
+{
+  "_comment": "Alt text is the approved caption for each photo. Width and height match the WebP files. Do not attach a cut name to 05 or a set name to 06.",
+  "storefront": {
+    "file": "01_storefront.webp",
+    "width": 1600,
+    "height": 1201,
+    "alt_ko": "수원 정자동 숯향기본가 외관. 흰 간판에 숯향기 본가와 숯불구이 전문, 한상에 정성을 담다라는 글씨가 있고, 분홍색 출입문이 보입니다.",
+    "alt_en": "Storefront of Suchyang Gibonga in Jeongja-dong, Suwon. The sign reads Suchyanggi Bonga, charcoal-grill specialist, and “a table prepared with care.” A pink entrance door is visible. Window posters and an older hours sign have been blurred."
+  },
+  "yangnyeomGalbi": {
+    "file": "02_yangnyeom_galbi_grill.webp",
+    "width": 1600,
+    "height": 1201,
+    "alt_ko": "숯불 석쇠 위에서 굽고 있는 한돈 양념갈비. 갈비뼈가 보이며 양념이 밴 고기가 익고 있습니다.",
+    "alt_en": "Marinated Handon pork galbi cooking on a charcoal grill, with the rib bones visible.",
+    "caption_ko": "한돈 양념갈비",
+    "caption_en": "Marinated Handon pork galbi"
+  },
+  "saenggalbi": {
+    "file": "03_hanwoo_saenggalbi.webp",
+    "width": 1600,
+    "height": 1201,
+    "alt_ko": "흰 접시에 담긴 한우 생갈비. 옆에 새송이와 꽃 장식이 있습니다. 등급이나 중량은 사진만으로 적지 않습니다.",
+    "alt_en": "A plate of unmarinated Hanwoo short ribs (saeng-galbi), garnished with king oyster mushrooms and a flower. Do not infer grade or weight from the photo alone.",
+    "caption_ko": "한우 생갈비",
+    "caption_en": "Hanwoo fresh galbi"
+  },
+  "chaekkeut": {
+    "file": "04_hanwoo_chaekkeut.webp",
+    "width": 1600,
+    "height": 1201,
+    "alt_ko": "검은 접시에 얇게 썬 한우 채끝등심이 네 점 담겨 있습니다.",
+    "alt_en": "Four slices of Hanwoo striploin (chaekkeut-deungsim) arranged on a dark plate.",
+    "caption_ko": "한우 채끝등심",
+    "caption_en": "Hanwoo striploin"
+  },
+  "charcoal": {
+    "file": "05_charcoal_grill.webp",
+    "width": 1600,
+    "height": 1201,
+    "alt_ko": "숯불이 올라온 석쇠 위에서 고기가 구워지고 있는 모습.",
+    "alt_en": "Meat grilling over an open charcoal fire. The cut is not identified."
+  },
+  "platter": {
+    "file": "06_meat_platter.webp",
+    "width": 1600,
+    "height": 1201,
+    "alt_ko": "석쇠 위 돌판에 양념 고기와 한우, 양파, 버섯이 함께 담긴 모습. 구성은 주문에 따라 달라질 수 있습니다.",
+    "alt_en": "A stone plate of marinated meat and Hanwoo beef with onion and mushroom, ready for the grill. The exact set and cuts are not identified from this photo alone.",
+    "caption_ko": "구성은 주문에 따라 달라질 수 있습니다.",
+    "caption_en": "The exact set and cuts are not identified from this photo alone."
+  },
+  "salchisal": {
+    "file": "07_hanwoo_salchisal.webp",
+    "width": 1600,
+    "height": 1072,
+    "alt_ko": "숯불 석쇠 위 검은 접시에 담긴 한우 살치살.",
+    "alt_en": "Hanwoo salchisal (chuck flap) on a black plate set over a charcoal grill.",
+    "caption_ko": "한우 살치살",
+    "caption_en": "Hanwoo salchisal"
+  },
+  "group": {
+    "file": "08_group_seating.webp",
+    "width": 1600,
+    "height": 1201,
+    "alt_ko": "숯향기본가 홀의 긴 테이블과 벤치, 여러 명이 함께 앉을 수 있는 자리입니다.",
+    "alt_en": "A long table with a bench in the dining hall, used for group seating. This is not a private room.",
+    "caption_ko": "긴 테이블과 벤치",
+    "caption_en": "Long table and bench for groups"
+  },
+  "hall": {
+    "file": "09_dining_hall.webp",
+    "width": 1600,
+    "height": 1201,
+    "alt_ko": "구리색 후드가 달린 숯향기본가 홀 내부. 칸막이 좌석과 숯불 테이블이 보입니다.",
+    "alt_en": "The dining hall at Suchyang Gibonga, with copper exhaust hoods and charcoal-grill tables.",
+    "caption_ko": "홀",
+    "caption_en": "Dining hall"
+  },
+  "ssam": {
+    "file": "10_ssam_selfbar.webp",
+    "width": 1600,
+    "height": 805,
+    "alt_ko": "상추, 깻잎, 고추, 양파 등이 담긴 쌈채소 셀프바.",
+    "alt_en": "The self-serve bar of ssam vegetables, with leafy wraps, peppers, and onions. The selection can change from day to day.",
+    "caption_ko": "쌈채소 셀프바. 품목은 날마다 달라질 수 있습니다.",
+    "caption_en": "Ssam vegetable self-serve bar. The selection can change from day to day."
+  }
+}

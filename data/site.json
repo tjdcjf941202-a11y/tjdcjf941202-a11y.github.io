@@ -1,0 +1,68 @@
+{
+  "_comment": "Operational facts for the website. Edit this file, then run: node scripts/build.mjs. siteUrl is the live https origin with no path and no trailing slash. Phone, hours, names, address, and map links are rendered from here into both language pages, JSON-LD, sitemap.xml, robots.txt, and llms.txt.",
+  "siteUrl": "https://tjdcjf941202-a11y.github.io",
+  "contentDate": "2026-12-15",
+  "nameKo": "숯향기본가 수원정자점",
+  "nameKoShort": "숯향기본가",
+  "nameEn": "Suchyang Gibonga Suwon Jeongja",
+  "nameEnProvisional": true,
+  "conceptKo": "숯불구이 한 상 전문, 한 상에 정성을 담다",
+  "phones": {
+    "primary": {
+      "display": "0507-1344-8559",
+      "tel": "+8250713448559",
+      "labelKo": "대표",
+      "labelEn": "Main"
+    },
+    "secondary": {
+      "display": "031-242-8559",
+      "tel": "+82312428559",
+      "labelKo": "유선",
+      "labelEn": "Landline"
+    }
+  },
+  "hours": {
+    "opens": "11:30",
+    "closes": "21:50",
+    "breakStart": "15:00",
+    "breakEnd": "16:00",
+    "lastOrder": "20:40",
+    "timezone": "Asia/Seoul"
+  },
+  "address": {
+    "fullKo": "경기도 수원시 장안구 수성로327번길 3, 1층 (정자동, 웬디빌딩)",
+    "fullEn": "1F, 3, Suseong-ro 327beon-gil, Jangan-gu, Suwon-si, Gyeonggi-do, Republic of Korea (Wendy Building, Jeongja-dong)",
+    "streetAddress": "수성로327번길 3, 1층 (정자동, 웬디빌딩)",
+    "addressLocality": "수원시 장안구",
+    "addressRegion": "경기도",
+    "postalCode": "16311",
+    "addressCountry": "KR"
+  },
+  "directionsKo": "수원 상공회의소 및 전문건설공제조합 인근, 성모척관병원 맞은편입니다.",
+  "directionsEn": "Near the Suwon Chamber of Commerce and the Specialty Construction Mutual Aid Association, across from Sungmo Spine Hospital (Seongmo Cheokgwan Hospital).",
+  "geo": {
+    "latitude": 37.292407,
+    "longitude": 127.007687
+  },
+  "maps": {
+    "naverPlace": "https://m.place.naver.com/restaurant/2042647548/home",
+    "naverMap": "https://map.naver.com/p/entry/place/2042647548",
+    "googleMaps": "https://maps.google.com/?cid=14771835098203829607",
+    "kakaoMap": "https://place.map.kakao.com/521859559"
+  },
+  "groupSeating": {
+    "min": 16,
+    "max": 26,
+    "styleKo": "입식",
+    "styleEn": "table seating"
+  },
+  "payment": {
+    "ko": "지역화폐, 제로페이",
+    "en": "Local currency (지역화폐) and Zero Pay (제로페이)",
+    "schema": "지역화폐, Zero Pay"
+  },
+  "instagram": {
+    "confirmed": false
+  },
+  "priceRange": "₩14,000–₩177,000"
+}
